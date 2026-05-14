@@ -1,7 +1,7 @@
-Welcome to the court-simulation wiki!
+Welcome to ChatreeDeka: CLI Court Simulation wiki!
 
 [[POC Specifications]]
 
-[[Presentation]]
-
 [[Data Extraction]]
+
+[[Presentation]]
